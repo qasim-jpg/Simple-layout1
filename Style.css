@@ -1,0 +1,71 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 2rem;
+      background: #eee;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 2rem;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      font-family: 'Georgia', serif;
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .top-bar, .top-menu, .card-row {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .top-bar div {
+      height: 20px;
+      background: #333;
+      flex: 1;
+    }
+
+    .top-bar div:first-child {
+      flex: 2;
+    }
+
+    .top-menu div {
+      height: 20px;
+      background: #333;
+      flex: 1;
+    }
+
+    .main-image {
+      background: #222;
+      height: 200px;
+      margin-bottom: 1rem;
+    }
+
+    .card-row {
+      justify-content: space-between;
+    }
+
+    .card {
+      flex: 1;
+      background: #444;
+      height: 120px;
+      margin-bottom: 0.5rem;
+    }
+
+    .text {
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+
+    .footer {
+      background: #333;
+      height: 40px;
+      margin-top: 1.5rem;
+    }
